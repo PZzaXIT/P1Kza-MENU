@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>P1Kza.X1T - ULTRA VIP 50+ FEATURES</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --glitch-red: #ff0055; --main-cyan: #4df2ff; }
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+        body {
+            margin: 0; padding: 0;
+            background: rgba(0,0,0,0.1); 
+            font-family: 'Orbitron', sans-serif;
+            overflow: hidden;
+            width: 100vw; height: 100vh;
+        }
+
+        /* CONTAINER MENU */
+        #draggableMenu {
+            position: absolute;
+            top: 20px; left: 20px;
+            width: 320px;
+            background: rgba(5, 5, 5, 0.98);
+            border: 2px solid var(--glitch-red);
+            border-radius: 10px;
+            box-shadow: 0 0 25px rgba(255, 0, 85, 0.6);
+            z-index: 9999;
+        }
+
+        .menu-header {
+            background: var(--glitch-red);
+            padding: 12px;
+            cursor: move;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 8px 8px 0 0;
+            touch-action: none;
+        }
+
+        .header-title { font-size: 10px; color: white; font-weight: bold; pointer-events: none; }
+        .btn-min { background: white; border: none; color: black; font-size: 12px; font-weight: bold; cursor: pointer; padding: 2px 8px; border-radius: 4px; }
+
+        /* BODY CONTENT */
+        .menu-body { padding: 15px; max-height: 450px; overflow-y: auto; display: block; }
+        
+        .glitch-logo { font-size: 16px; text-align: center; color: white; margin-bottom: 10px; text-shadow: 2px 2px var(--main-cyan); }
+        .key-input { width: 100%; background: #000; border: 1px solid var(--main-cyan); color: white; padding: 10px; text-align: center; font-family: 'Orbitron'; font-size: 12px; margin-bottom: 10px; border-radius: 5px; }
+
+        /* VIP LOCK SYSTEM */
+        .vip-locked { filter: blur(12px) brightness(0.4); opacity: 0.2; pointer-events: none !important; }
+        .vip-unlocked { filter: none; opacity: 1; pointer-events: auto !important; }
+
+        /* LIST ITEM */
+        .category { 
+            background: rgba(77, 242, 255, 0.1); 
+            color: var(--main-cyan); 
+            font-size: 10px; 
+            padding: 8px; 
+            margin: 15px 0 8px 0; 
+            border-left: 4px solid var(--main-cyan); 
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .row { display: flex; justify-content: space-between; align-items: center; margin: 12px 0; font-size: 11px; color: #fff; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 5px; }
+
+        input[type="checkbox"] { width: 18px; height: 18px; cursor: pointer; accent-color: #00ff41; }
+        input[type="range"] { cursor: pointer; accent-color: var(--glitch-red); width: 80px; }
+
+        .btn-apply { width: 100%; background: var(--glitch-red); color: white; border: none; padding: 12px; font-family: 'Orbitron'; font-weight: bold; border-radius: 5px; margin-top: 15px; cursor: pointer; box-shadow: 0 0 10px var(--glitch-red); }
+
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-thumb { background: var(--glitch-red); border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <div id="draggableMenu">
+        <div class="menu-header" id="menuHeader">
+            <span class="header-title">P1Kza.X1T ULTRA V2</span>
+            <button class="btn-min" onclick="toggleMenu()">_</button>
+        </div>
+
+        <div class="menu-body" id="menuContent">
+            <div class="glitch-logo">ULTRA MOD MENU</div>
+
+            <input type="text" id="vipKey" class="key-input" placeholder="MASUKKAN KEY..." oninput="checkKey()">
+            <div id="status" style="font-size: 9px; text-align: center; color: var(--glitch-red); margin-bottom: 10px; font-weight: bold;">STATUS: LOCKED</div>
+
+            <div id="featureList" class="vip-locked">
+                
+                <div class="category">AIMBOT MODULES</div>
+                <div class="row"><span>GOD AIMLOCK</span><input type="checkbox"></div>
+                <div class="row"><span>AUTO HEADSHOT</span><input type="range" min="0" max="100"></div>
+                <div class="row"><span>AIM SMOOTH</span><input type="range" min="0" max="10"></div>
+                <div class="row"><span>AIM FOV</span><input type="range" min="0" max="360"></div>
+                <div class="row"><span>MAGIC BULLET V2</span><input type="checkbox"></div>
+                <div class="row"><span>SILENT AIM</span><input type="checkbox"></div>
+                <div class="row"><span>BULLET TRACKING</span><input type="checkbox"></div>
+                <div class="row"><span>PREDICTION AIM</span><input type="checkbox"></div>
+                <div class="row"><span>NO RECOIL 100%</span><input type="checkbox"></div>
+                <div class="row"><span>NO SPREAD</span><input type="checkbox"></div>
+                <div class="row"><span>INSTANT HIT</span><input type="checkbox"></div>
+                <div class="row"><span>FAST RELOAD</span><input type="checkbox"></div>
+
+                <div class="category">ESP & VISUALS</div>
+                <div class="row"><span>ESP SKELETON</span><input type="checkbox"></div>
+                <div class="row"><span>ESP BOX 3D</span><input type="checkbox"></div>
+                <div class="row"><span>ESP LINE</span><input type="checkbox"></div>
+                <div class="row"><span>ESP NAME</span><input type="checkbox"></div>
+                <div class="row"><span>ESP DISTANCE</span><input type="checkbox"></div>
+                <div class="row"><span>ESP HEALTH</span><input type="checkbox"></div>
+                <div class="row"><span>ESP WEAPON</span><input type="checkbox"></div>
+                <div class="row"><span>X-RAY VISION</span><input type="checkbox"></div>
+                <div class="row"><span>CHAMS NEON</span><input type="checkbox"></div>
+                <div class="row"><span>NIGHT MODE PRO</span><input type="checkbox"></div>
+                <div class="row"><span>WALLHACK COLOR</span><input type="checkbox"></div>
+                <div class="row"><span>ANTENNA 100M</span><input type="checkbox"></div>
+
+                <div class="category">MOVEMENT HACK</div>
+                <div class="row"><span>SPEED HACK 5X</span><input type="range" min="1" max="5"></div>
+                <div class="row"><span>FLY HACK</span><input type="checkbox"></div>
+                <div class="row"><span>GHOST WALK</span><input type="checkbox"></div>
+                <div class="row"><span>SUPER JUMP</span><input type="checkbox"></div>
+                <div class="row"><span>UNDERWATER RUN</span><input type="checkbox"></div>
+                <div class="row"><span>WALL RUN</span><input type="checkbox"></div>
+                <div class="row"><span>TELEPORT KILL</span><input type="checkbox"></div>
+                <div class="row"><span>NO FALL DAMAGE</span><input type="checkbox"></div>
+                <div class="row"><span>FAST SWIMMING</span><input type="checkbox"></div>
+                <div class="row"><span>AUTO REVIVE</span><input type="checkbox"></div>
+
+                <div class="category">VEHICLE MODS</div>
+                <div class="row"><span>FLYING CAR</span><input type="checkbox"></div>
+                <div class="row"><span>VEHICLE SPEED</span><input type="range" min="1" max="10"></div>
+                <div class="row"><span>WATER DRIVING</span><input type="checkbox"></div>
+                <div class="row"><span>CAR TELEPORT</span><input type="checkbox"></div>
+                <div class="row"><span>INSTANT STOP</span><input type="checkbox"></div>
+                <div class="row"><span>AUTO REPAIR</span><input type="checkbox"></div>
+                <div class="row"><span>VEHICLE CHAMS</span><input type="checkbox"></div>
+                <div class="row"><span>LONG JUMP CAR</span><input type="checkbox"></div>
+
+                <div class="category">SYSTEM & BYPASS</div>
+                <div class="row"><span>BYPASS ANTIBAN V9</span><input type="checkbox" checked></div>
+                <div class="row"><span>ANTIDOT LOGS</span><input type="checkbox" checked></div>
+                <div class="row"><span>FPS BOOSTER</span><input type="checkbox"></div>
+                <div class="row"><span>LOW GRAPHIC</span><input type="checkbox"></div>
+                <div class="row"><span>WIDE VIEW (IPAD)</span><input type="checkbox"></div>
+                <div class="row"><span>CLEAN REPORTS</span><input type="checkbox"></div>
+                <div class="row"><span>AUTO WIN MATCH</span><input type="checkbox"></div>
+                <div class="row"><span>SERVER CRASHER</span><input type="checkbox"></div>
+                <div class="row"><span>LAG MAKER</span><input type="checkbox"></div>
+                <div class="row"><span>UNLOCK ALL SKIN</span><input type="checkbox"></div>
+
+            </div>
+
+            <button class="btn-apply" onclick="alert('Configuration Saved & Injected!')">INJECT FEATURES</button>
+            <div style="font-size: 8px; text-align: center; color: #555; margin-top: 10px;">CREDITS: P1Kza.X1T
+        </div>
+<div style="font-size: 9px; color: #888; margin-bottom: 8px;">FOLLOW US FOR UPDATES</div>
+                <a href="https://whatsapp.com/channel/0029Vb72U0iJf05e5c8At63j" target="_blank" class="https://whatsapp.com/channel/0029Vb72U0iJf05e5c8At63j">WhatsApp</a>
+                <a href="https://t.me/@p1kzaa" target="_blank" class="usn">Telegram</a>
+                <a href="https://discord.gg/k9qreWaE4" target="_blank" class="https://discord.gg/k9qreWaE4">Discord</a>
+                <div style="font-size: 7px; color: #444; margin-top: 10px;">DEVELOPED BY P1Kza.X1T © 2026</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- LOGIKA DRAG (MOBILE & PC) ---
+        const menu = document.getElementById("draggableMenu");
+        const header = document.getElementById("menuHeader");
+        let active = false;
+        let currentX, currentY, initialX, initialY;
+        let xOffset = 0, yOffset = 0;
+
+        header.addEventListener("touchstart", dragStart, false);
+        header.addEventListener("mousedown", dragStart, false);
+        document.addEventListener("touchend", dragEnd, false);
+        document.addEventListener("mouseup", dragEnd, false);
+        document.addEventListener("touchmove", drag, false);
+        document.addEventListener("mousemove", drag, false);
+
+        function dragStart(e) {
+            if (e.type === "touchstart") {
+                initialX = e.touches[0].clientX - xOffset;
+                initialY = e.touches[0].clientY - yOffset;
+            } else {
+                initialX = e.clientX - xOffset;
+                initialY = e.clientY - yOffset;
+            }
+            if (e.target === header) active = true;
+        }
+
+        function dragEnd() {
+            initialX = currentX;
+            initialY = currentY;
+            active = false;
+        }
+
+        function drag(e) {
+            if (active) {
+                e.preventDefault();
+                if (e.type === "touchmove") {
+                    currentX = e.touches[0].clientX - initialX;
+                    currentY = e.touches[0].clientY - initialY;
+                } else {
+                    currentX = e.clientX - initialX;
+                    currentY = e.clientY - initialY;
+                }
+                xOffset = currentX;
+                yOffset = currentY;
+                setTranslate(currentX, currentY, menu);
+            }
+        }
+
+        function setTranslate(xPos, yPos, el) {
+            el.style.transform = `translate3d(${xPos}px, ${yPos}px, 0)`;
+        }
+
+        // --- LOGIKA MINIMIZE ---
+        function toggleMenu() {
+            const content = document.getElementById("menuContent");
+            content.style.display = (content.style.display === "none") ? "block" : "none";
+        }
+
+        // --- LOGIKA KEY (REAL-TIME) ---
+        const KEYS = ["P1KZA-VIP", "ADMIN"];
+        function checkKey() {
+            const input = document.getElementById("vipKey").value.trim();
+            const list = document.getElementById("featureList");
+            const status = document.getElementById("status");
+
+            if (KEYS.includes(input)) {
+                list.classList.remove("vip-locked");
+                list.classList.add("vip-unlocked");
+                status.innerText = "STATUS: ACCESS GRANTED!";
+                status.style.color = "#00ff41";
+            } else {
+                list.classList.add("vip-locked");
+                list.classList.remove("vip-unlocked");
+                status.innerText = "STATUS: LOCKED";
+                status.style.color = "#ff0055";
+            }
+        }
+    </script>
+</body>
+</html>
